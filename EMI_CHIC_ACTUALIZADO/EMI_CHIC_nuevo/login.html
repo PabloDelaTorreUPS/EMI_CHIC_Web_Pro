@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login | EMI CHIC</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="index.html"><img src="assets/logo.jpg" alt="EMI CHIC" /></a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav__link">Inicio</a>
+        <a href="servicios.html" class="nav__link">Servicios</a>
+        <a href="login.html" class="nav__link is-active">Acceso</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="wrap">
+      <div class="pagehead" style="text-align:center">
+        <h1>Bienvenida</h1>
+        <p class="muted">Ingresa con tus credenciales para acceder al sistema.</p>
+      </div>
+
+      <div style="max-width:420px;margin:0 auto;">
+        <form class="form card" id="loginForm">
+          <label>Usuario
+            <input required type="text" name="usuario" placeholder="admin  o  usuario" />
+          </label>
+          <label>Contraseña
+            <input required type="password" name="password" placeholder="Contraseña" />
+          </label>
+          <button class="btn" type="submit">Ingresar</button>
+          <p class="fine" id="loginMsg" aria-live="polite" style="color:#c25;margin:0"></p>
+        </form>
+
+        <div class="card" style="margin-top:14px;font-size:13px;">
+          <p class="fine" style="margin:0 0 8px;font-weight:600;">Credenciales demo:</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+            <div style="background:#faf5f5;border-radius:10px;padding:10px;border:1px solid var(--border)">
+              <strong style="display:block;color:var(--accent2)">👑 Admin</strong>
+              <span class="muted">usuario: <b>admin</b></span><br>
+              <span class="muted">pass: <b>1234</b></span>
+            </div>
+            <div style="background:#faf5f5;border-radius:10px;padding:10px;border:1px solid var(--border)">
+              <strong style="display:block;color:var(--accent2)">👤 Usuario</strong>
+              <span class="muted">usuario: <b>usuario</b></span><br>
+              <span class="muted">pass: <b>1234</b></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 EMI CHIC</span>
+      <span class="muted">Acceso restringido</span>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
